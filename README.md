@@ -16,6 +16,8 @@
 
 # KanaDojo かな道場
 
+[Watch the 8 second promo](./promo/promo.mp4)
+
 <div align="center">
 
 ![KanaDojo Banner](https://github.com/user-attachments/assets/56716ee9-9347-4224-9fe2-ef1beb93e286)
